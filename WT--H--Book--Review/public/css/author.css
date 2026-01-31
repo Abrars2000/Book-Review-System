@@ -1,0 +1,86 @@
+/* --- FINAL EXACT AUTHOR PROFILE DESIGN --- */
+.author-profile-card {
+  background: #fff;
+  padding: 30px 35px;
+  border-radius: 16px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+  margin-top: 120px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.author-profile-header {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.author-profile-header img {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  object-fit: cover; /* This is the key fix for the image */
+  border: 3px solid #00c8a7; /* Teal border like example */
+}
+.author-header-info {
+  flex-grow: 1; /* Pushes stats to the right */
+}
+.author-header-info h2 {
+  margin: 0;
+  font-size: 2.2em;
+  font-weight: 700;
+  color: var(--dark-color);
+}
+.author-subtitle {
+  margin: 0;
+  color: #666;
+  font-size: 1.1em;
+}
+.author-stats {
+  display: flex;
+  gap: 25px;
+  text-align: center;
+}
+.stat-item .stat-value {
+  font-size: 2em;
+  font-weight: 700;
+  color: var(--dark-color);
+}
+.stat-item .stat-label {
+  display: block;
+  color: #777;
+  font-size: 0.9em;
+}
+.author-bio {
+  font-size: 1.1em;
+  color: #444;
+  line-height: 1.8;
+  border-top: 1px solid #f0f0f0;
+  padding-top: 25px;
+  margin-top: 25px;
+  margin-bottom: 30px;
+}
+.author-actions {
+  display: flex;
+}
+.follow-btn {
+  padding: 10px 25px;
+  font-weight: 600;
+  font-size: 1em;
+  border-radius: 25px;
+  border: 2px solid transparent;
+  transition: all 0.3s ease;
+  background-color: #008080; /* Teal solid button */
+  color: #fff !important;
+}
+.follow-btn.following {
+  background-color: #fff;
+  color: #008080 !important; /* Teal outline button */
+  border-color: #008080;
+}
+.author-books-section {
+  margin-top: 60px;
+}
+.author-books-section .book-card h3 a {
+  text-decoration: none;
+  color: var(--dark-color);
+}
